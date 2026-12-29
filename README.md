@@ -23,7 +23,7 @@
 | Name | Student ID | Role |
 | :--- | :--- | :--- |
 | **MD. Simamul Islam Shawon** | `2023200000538` | Lead Developer & System Design |
-| **[Teammate Name Placeholder]** | `[Student ID]` | Team Member |
+| **Farin Anjum** | `2023200000656` | Team Member |
 
 ---
 

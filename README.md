@@ -11,7 +11,7 @@
 
 **MycoGuard 3D** is an interactive, realistic 3D embedded systems presentation built with **Three.js** and **Tailwind CSS**. It simulates an ESP32-based closed mushroom growing room designed to prevent *Trichoderma* (green mold) contamination, automate climate control (Humidity, Temperature, $\text{CO}_2$), and provide early visual alerts via an **ESP32-CAM** and **SIM800L GSM** backup.
 
-> **Live Demo:** `[Add Your Vercel Live Link Here]`
+> **Live Demo:** `https://mycoguard-3d.vercel.app/`
 
 ---
 
@@ -131,27 +131,6 @@ flowchart TB
 | `H` | Hide / Show UI (Clean Presentation Mode) |
 | `R` | Restart from Step 1 |
 | **Mouse Drag / Scroll** | Orbit, pan, and zoom the 3D scene freely |
-
----
-
-## 🚀 Deploying to Vercel from GitHub
-
-1. **Rename the HTML file** to `index.html` in the root of your GitHub repository so Vercel automatically serves it as the homepage.
-2. **Create a `screenshots/` folder** and upload your captured images matching the filenames above (including `banner.png` for the top preview).
-3. **Push to GitHub:**
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: MycoGuard 3D Presentation"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-repo>.git
-   git push -u origin main
-   ```
-4. **Deploy on Vercel:**
-   - Go to [vercel.com](https://vercel.com) and click **Add New → Project**.
-   - Import your GitHub repository.
-   - Leave **Framework Preset** as `Other` (static site) and click **Deploy**.
-   - Your 3D presentation will be live in seconds!
 
 ---
 

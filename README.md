@@ -90,17 +90,16 @@ flowchart TB
 
 ## 📸 Screenshots
 
-> *Replace the placeholder paths below after uploading your screenshots to a `screenshots/` folder in your repository.*
 
-| Exterior View (Step 1) | Spore Entry & Infection (Step 2–3) |
+| Exterior View (Step 1) | Spore Entry (Step 2–3) |
 | :---: | :---: |
 | ![Exterior View](screenshots/step1-exterior.png) | ![Spore Entry](screenshots/step2-spores.png) |
 
-| Realistic Hardware & Data Flow (Step 4) | Active Scanning & Alert (Step 5) |
+| Realistic Hardware & Data Flow (Step 4) | Active Scanning  (Step 5) |
 | :---: | :---: |
 | ![Hardware Overview](screenshots/step4-hardware.png) | ![Active Scanning](screenshots/step5-scanning.png) |
 
-| System Block Diagram (Press `D`) | Outcome & Final Circuit View (Step 6) |
+| System Block Diagram (Press `D`) | Outcome & Final View (Step 6) |
 | :---: | :---: |
 | ![Block Diagram](screenshots/block-diagram.png) | ![Outcome](screenshots/step6-outcome.png) |
 

@@ -11,7 +11,7 @@
 
 **MycoGuard 3D** is an interactive, realistic 3D embedded systems presentation built with **Three.js** and **Tailwind CSS**. It simulates an ESP32-based closed mushroom growing room designed to prevent *Trichoderma* (green mold) contamination, automate climate control (Humidity, Temperature, $\text{CO}_2$), and provide early visual alerts via an **ESP32-CAM** and **SIM800L GSM** backup.
 
-> **Live Demo:** `https://mycoguard-3d.vercel.app/`
+> **Live Demo:** [https://mycoguard-3d.vercel.app](https://mycoguard-3d.vercel.app)
 
 ---
 
